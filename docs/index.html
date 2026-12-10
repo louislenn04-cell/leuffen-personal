@@ -232,6 +232,16 @@ section.dark .fine{color:#cfe8cf}
 @media (max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-visual{display:none}.kpis,.quotes{grid-template-columns:1fr}}
 @media (max-width:560px){.btn-head{font-size:14px;padding:9px 14px}}
 @media (max-width:380px){.btn-head{font-size:13px;padding:8px 12px}}
+.trustbar{background:#fff;border-bottom:1px solid var(--line)}
+.trustbar .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.trustbar .wrap>div{padding:22px 20px 22px 44px;position:relative;border-left:1px solid var(--line)}
+.trustbar .wrap>div:first-child{border-left:0;padding-left:28px}
+.trustbar .wrap>div::before{content:"✓";position:absolute;left:18px;top:23px;width:18px;height:18px;border-radius:50%;background:var(--green);color:#fff;font-size:11px;display:grid;place-items:center}
+.trustbar .wrap>div:first-child::before{left:2px}
+.trustbar b{display:block;font-size:15px}
+.trustbar span{display:block;color:var(--muted);font-size:13.5px;line-height:1.4}
+@media (max-width:900px){.trustbar .wrap{grid-template-columns:1fr 1fr}.trustbar .wrap>div:nth-child(3){border-left:0;padding-left:28px}.trustbar .wrap>div:nth-child(3)::before{left:2px}.trustbar .wrap>div:nth-child(n+3){border-top:1px solid var(--line)}}
+@media (max-width:560px){.trustbar .wrap>div{padding:16px 8px 16px 30px}.trustbar .wrap>div::before{left:6px;top:17px}.trustbar .wrap>div:first-child,.trustbar .wrap>div:nth-child(3){padding-left:26px}.trustbar .wrap>div:first-child::before,.trustbar .wrap>div:nth-child(3)::before{left:2px}.trustbar b{font-size:14px}.trustbar span{font-size:12.5px}}
 </style>
 </head>
 <body>
@@ -269,6 +279,13 @@ section.dark .fine{color:#cfe8cf}
   </div>
 </div></div>
 
+<div class="trustbar"><div class="wrap">
+  <div><b>Nur bei Erfolg</b><span>Keine Grundgebühr, kein Vorab-Honorar</span></div>
+  <div><b>Persönlich geprüft</b><span>Vorgespräch mit jeder Kandidatin</span></div>
+  <div><b>Mit Einverständnis</b><span>Jede Vorstellung nur mit Zustimmung der Kandidatin</span></div>
+  <div><b>Ein Angebot von leuffen.de</b><span>Ihr Partner für Praxen aus Essen</span></div>
+</div></div>
+
 <section id="ablauf" class="steps-sec"><div class="wrap">
   <h2>So einfach <span>geht’s</span></h2>
   <div class="steps">
@@ -287,19 +304,6 @@ section.dark .fine{color:#cfe8cf}
   </div>
 </div></section>
 
-<!-- VERTRAUEN: ausgeblendet, bis echte Inhalte vorliegen. Zum Einblenden "hidden" entfernen. -->
-<section id="vertrauen" class="alt" hidden><div class="wrap">
-  <h2>Praxen, die uns <span>vertrauen</span></h2>
-  <div class="kpis">
-    <div><b>[ZAHL]</b><span>vermittelte Fachkräfte</span></div>
-    <div><b>[ZAHL]</b><span>Partnerpraxen</span></div>
-    <div><b>[ZAHL] Tage</b><span>bis zum ersten Gespräch</span></div>
-  </div>
-  <div class="quotes">
-    <figure class="quote"><blockquote>„[ZITAT PRAXIS 1]“</blockquote><figcaption><b>[NAME]</b>[PRAXIS, ORT]</figcaption></figure>
-    <figure class="quote"><blockquote>„[ZITAT PRAXIS 2]“</blockquote><figcaption><b>[NAME]</b>[PRAXIS, ORT]</figcaption></figure>
-  </div>
-</div></section>
 
 <section id="verguetung" class="dark"><div class="wrap">
   <h2>Klare Preise. <span>Nur bei Erfolg.</span></h2>
@@ -323,8 +327,6 @@ section.dark .fine{color:#cfe8cf}
 <section id="kontakt-cta"><div class="wrap">
   <div class="cta">
     <h2>Welche Stelle dürfen wir besetzen?</h2>
-    <!-- ANSPRECHPARTNER: ausgeblendet, bis Foto/Name vorliegen. -->
-    <div class="person" hidden><img src="" alt="" width="72" height="72"><div><b>[NAME]</b><span>Ihr Ansprechpartner</span></div></div>
     <p>Mo.–Sa. 09:00 bis 18:00 Uhr</p>
     <div class="actions">
       <a class="btn ghost" href="tel:+4920185891930">(0201) 85 89 19 30</a>
