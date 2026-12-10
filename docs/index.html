@@ -242,6 +242,9 @@ section.dark .fine{color:#cfe8cf}
 .trustbar span{display:block;color:var(--muted);font-size:13.5px;line-height:1.4}
 @media (max-width:900px){.trustbar .wrap{grid-template-columns:1fr 1fr}.trustbar .wrap>div:nth-child(3){border-left:0;padding-left:28px}.trustbar .wrap>div:nth-child(3)::before{left:2px}.trustbar .wrap>div:nth-child(n+3){border-top:1px solid var(--line)}}
 @media (max-width:560px){.trustbar .wrap>div{padding:16px 8px 16px 30px}.trustbar .wrap>div::before{left:6px;top:17px}.trustbar .wrap>div:first-child,.trustbar .wrap>div:nth-child(3){padding-left:26px}.trustbar .wrap>div:first-child::before,.trustbar .wrap>div:nth-child(3)::before{left:2px}.trustbar b{font-size:14px}.trustbar span{font-size:12.5px}}
+.steps{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:1000px){.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.steps{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -258,7 +261,7 @@ section.dark .fine{color:#cfe8cf}
     <h1>Wir finden <span>schnell qualifiziertes und passendes</span> Personal für Ihre Praxis</h1>
     <p class="sub">Sie zahlen nur, wenn es klappt.</p>
     <ul class="checks">
-      <li>Vorab geprüfte Fachkräfte</li>
+      <li>Vorab geprüfte Fachkräfte im übersichtlichen Dossier</li>
       <li>Keine Grundgebühr</li>
       <li>Ihr Aufwand: ein Telefonat</li>
     </ul>
@@ -268,7 +271,7 @@ section.dark .fine{color:#cfe8cf}
 
 <div class="trustbar"><div class="wrap">
   <div><b>Nur bei Erfolg</b><span>Keine Grundgebühr, kein Vorab-Honorar</span></div>
-  <div><b>Persönlich geprüft</b><span>Vorgespräch mit allen Bewerbenden</span></div>
+  <div><b>Persönlich geprüft</b><span>Vorgespräch und Dossier zu allen Bewerbenden</span></div>
   <div><b>Mit Einverständnis</b><span>Vorstellung nur mit Zustimmung der Bewerbenden</span></div>
   <div><b>Ein Angebot von leuffen.de</b><span>Ihr Partner für Praxismarketing</span></div>
 </div></div>
@@ -278,7 +281,8 @@ section.dark .fine{color:#cfe8cf}
   <div class="steps">
     <div class="step"><div class="n">1</div><h3>Stelle melden</h3><p>Ein kurzes Telefonat. Mehr brauchen wir nicht.</p></div>
     <div class="step"><div class="n">2</div><h3>Wir suchen und prüfen</h3><p>Eigene Kampagnen, persönliches Vorgespräch mit allen Bewerbenden.</p></div>
-    <div class="step"><div class="n">3</div><h3>Sie lernen nur Passende kennen</h3><p>Sie führen nur Gespräche, die sich lohnen.</p></div>
+    <div class="step"><div class="n">3</div><h3>Sie erhalten ein Dossier</h3><p>Alle geprüften Bewerbenden übersichtlich auf einen Blick.</p></div>
+    <div class="step"><div class="n">4</div><h3>Sie lernen nur Passende kennen</h3><p>Sie wählen aus und führen nur Gespräche, die sich lohnen.</p></div>
   </div>
 </div></section>
 
@@ -287,7 +291,7 @@ section.dark .fine{color:#cfe8cf}
   <div class="compare">
     <div class="cmp"><h3>Stellenanzeigen</h3><p>Sie zahlen vorab. Sortieren müssen Sie selbst.</p></div>
     <div class="cmp"><h3>Klassische Vermittlung</h3><p>Oft eine Provision nach Jahresgehalt, fällig auf einmal.</p></div>
-    <div class="cmp ours"><div class="tag">personal@leuffen.de</div><h3>Wir</h3><p>Wir sortieren vor. Sie zahlen Schritt für Schritt, nur bei Erfolg.</p></div>
+    <div class="cmp ours"><div class="tag">personal@leuffen.de</div><h3>Wir</h3><p>Wir prüfen vor und schicken Ihnen ein Dossier. Sie zahlen nur bei Erfolg.</p></div>
   </div>
 </div></section>
 
