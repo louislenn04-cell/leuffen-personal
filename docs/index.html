@@ -264,6 +264,16 @@ section.dark .fine{color:#cfe8cf}
  .timeline .step .n{position:absolute;left:0;top:0;margin:0}
  .timeline .step:last-child{padding-bottom:0}
 }
+.roles{display:grid;grid-template-columns:1.4fr 1fr;gap:40px}
+.role-group h3{font-size:14px;text-transform:uppercase;letter-spacing:.1em;color:var(--green-d);margin-bottom:14px}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+.chips li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:15px;font-weight:600;white-space:nowrap}
+.chips li::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);margin-right:9px;vertical-align:middle;position:relative;top:-1px}
+.roles-note{margin-top:28px;color:var(--muted)}
+.roles-note a{color:var(--green-d);font-weight:600}
+#berufe h2{margin-bottom:30px}
+@media (max-width:900px){.roles{grid-template-columns:1fr;gap:28px}}
+@media (max-width:560px){.chips li{font-size:14px;padding:8px 13px;white-space:normal}}
 </style>
 </head>
 <body>
@@ -309,7 +319,16 @@ section.dark .fine{color:#cfe8cf}
   </div>
 </div></section>
 
-<section id="alternativen" class="alt"><div class="wrap">
+<section id="berufe" class="alt"><div class="wrap">
+  <h2>Wen wir für Sie <span>finden</span></h2>
+  <div class="roles">
+    <div class="role-group"><h3>Arztpraxis</h3><ul class="chips"><li>Medizinische Fachangestellte (MFA)</li><li>Erstkraft / leitende MFA</li><li>Praxismanagement</li><li>NäPA / VERAH</li><li>MTR / MTL (Radiologie, Labor)</li><li>Pflegefachkräfte</li><li>Empfang &amp; Rezeption</li><li>Abrechnung</li><li>Auszubildende MFA</li></ul></div>
+    <div class="role-group"><h3>Zahnarztpraxis</h3><ul class="chips"><li>Zahnmedizinische Fachangestellte (ZFA)</li><li>Prophylaxe (ZMP)</li><li>Dentalhygiene (DH)</li><li>Fachassistenz (ZMF)</li><li>Verwaltung (ZMV)</li><li>Auszubildende ZFA</li></ul></div>
+  </div>
+  <p class="roles-note">Ihre Stelle ist nicht dabei? <a href="#kontakt-cta">Sprechen Sie uns an.</a></p>
+</div></section>
+
+<section id="alternativen"><div class="wrap">
   <h2>Anzeigen bringen wenig. <span>Vermittler kosten viel.</span></h2>
   <div class="compare">
     <div class="cmp"><h3>Stellenanzeigen</h3><p>Sie zahlen vorab. Sortieren müssen Sie selbst.</p></div>
