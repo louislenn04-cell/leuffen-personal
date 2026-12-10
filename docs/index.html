@@ -107,7 +107,7 @@ footer .copy{border-top:1px solid #333;padding-top:22px;display:flex;justify-con
 .fee p{color:var(--muted);font-size:15px}
 .notes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .notes h3{font-size:17px}
-@media (max-width:900px){.fees,.notes{grid-template-columns:1fr}}
+@media (max-width:900px){.fees,.notes,.grid.three{grid-template-columns:1fr}}
 .alts{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
 .alt-row{background:#fff;border:1px solid var(--line);border-left:4px solid #c9cfcb;padding:22px 26px;border-radius:var(--r)}
 .alt-row h3{font-size:18px;margin-bottom:6px}
@@ -154,6 +154,28 @@ h1,h2,h3{overflow-wrap:break-word}
 .step p{color:var(--muted);font-size:15.5px}
 @media (max-width:900px){.steps{grid-template-columns:1fr}}
 @media (max-width:560px){.steps-sec{padding:56px 0}.step{padding:22px}}
+.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.compare{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}
+.cmp{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px;position:relative}
+.cmp h3{font-size:19px;margin-bottom:16px;min-height:2.5em}
+.cmp dl{display:grid;gap:4px}
+.cmp dt{font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-top:10px}
+.cmp dd{font-size:15.5px}
+.cmp.ours{border:2px solid var(--green);background:var(--green-l)}
+.cmp.ours dd{font-weight:600}
+.cmp .tag{position:absolute;top:-13px;left:28px;background:var(--green);color:#fff;font-size:12.5px;font-weight:700;padding:4px 12px;border-radius:var(--r)}
+.feat .kicker{padding:0;border:0}
+.example{background:var(--bg2);border:1px solid var(--line);border-radius:var(--r);padding:22px 26px;font-size:15.5px;color:var(--text)}
+.faq{display:grid;gap:12px;max-width:860px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:0 24px}
+.faq summary{cursor:pointer;list-style:none;font-weight:600;padding:18px 32px 18px 0;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);font-size:24px;font-weight:400;color:var(--green-d)}
+.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--muted);padding-bottom:20px;font-size:15.5px}
+.faq a{color:var(--green-d)}
+@media (max-width:900px){.grid.three{grid-template-columns:1fr}.compare{grid-template-columns:1fr;gap:28px}.cmp h3{min-height:0}}
+@media (max-width:560px){.cmp{padding:24px}.faq details{padding:0 18px}.example{padding:18px}}
 </style>
 </head>
 <body>
@@ -168,105 +190,91 @@ h1,h2,h3{overflow-wrap:break-word}
   <div>
     <div class="eyebrow">Personalvermittlung für medizinische Praxen</div>
     <h1>Wir finden <span>schnell qualifiziertes und passendes</span> Personal für Ihre Praxis</h1>
-    <p class="sub">Sie nennen uns Ihre offene Stelle. Wir suchen, prüfen und stellen Ihnen nur Kandidatinnen vor, die zu Ihrer Praxis passen. Bezahlt wird nur bei Erfolg.</p>
+    <p class="sub">Sie nennen uns Ihre offene Stelle. Wir gewinnen Bewerberinnen, prüfen sie im persönlichen Gespräch und stellen Ihnen nur die vor, die wirklich passen. Sie zahlen ausschließlich für Ergebnisse.</p>
     <ul class="checks">
       <li><b>Schnell:</b> Bewerbungen aus unseren laufenden Recruiting-Kampagnen</li>
       <li><b>Qualifiziert:</b> Jede Kandidatin wird vorab von uns geprüft</li>
-      <li><b>Passend:</b> Sie lernen nur Kandidatinnen kennen, die zu Ihrer Stelle passen</li>
-      <li><b>Erfolgsorientiert:</b> Sie zahlen nur für konkrete Ergebnisse</li>
+      <li><b>Passend:</b> Sie führen nur Gespräche, die sich lohnen</li>
+      <li><b>Ohne Risiko:</b> Keine Grundgebühr, kein Vorab-Honorar</li>
     </ul>
-    <div class="actions"><a class="btn" href="#kontakt-cta">Offene Stelle melden</a><a class="btn ghost" href="#ablauf">So funktioniert’s</a></div>
+    <div class="actions"><a class="btn" href="#kontakt-cta">Offene Stelle melden</a><a class="btn ghost" href="#verguetung">Kosten ansehen</a></div>
   </div>
 </div></div>
 
 <section id="ablauf" class="steps-sec"><div class="wrap">
   <div class="kicker">So funktioniert’s</div>
-  <h2>In drei Schritten zur <span>passenden Fachkraft</span></h2>
+  <h2>Ihr Aufwand: <span>ein Telefonat</span>. Den Rest übernehmen wir.</h2>
   <div class="steps">
-    <div class="step"><div class="n">1</div><h3>Sie melden Ihre Stelle</h3><p>Ein kurzes Gespräch genügt: Welche Qualifikation, welcher Stellenumfang, ab wann?</p></div>
-    <div class="step"><div class="n">2</div><h3>Wir suchen und prüfen</h3><p>Über unsere Recruiting-Kampagnen finden wir Bewerberinnen und prüfen sie vorab im Gespräch.</p></div>
-    <div class="step"><div class="n">3</div><h3>Sie lernen passende Kandidatinnen kennen</h3><p>Sie führen nur Gespräche, die sich lohnen, und zahlen nur bei Erfolg.</p></div>
+    <div class="step"><div class="n">1</div><h3>Sie melden Ihre Stelle</h3><p>In einem kurzen Gespräch klären wir Qualifikation, Stellenumfang, Eintrittstermin und was Ihrer Praxis wichtig ist.</p></div>
+    <div class="step"><div class="n">2</div><h3>Wir suchen und prüfen</h3><p>Wir gewinnen Bewerberinnen über eigene Kampagnen und führen mit jeder Kandidatin ein Vorgespräch.</p></div>
+    <div class="step"><div class="n">3</div><h3>Sie lernen passende Kandidatinnen kennen</h3><p>Sie erhalten nur geprüfte Profile und entscheiden selbst, wen Sie zum Gespräch einladen.</p></div>
   </div>
 </div></section>
 
-<section id="problem"><div class="wrap">
-  <h2>Gutes Fachpersonal zu finden, kostet <span>Zeit und Nerven</span></h2>
-  <p class="lead">Viele Praxen suchen über Monate nach Verstärkung. Die Suche läuft neben dem Praxisalltag und bindet Zeit, die eigentlich für Patientinnen und Patienten gebraucht wird.</p>
-  <div class="grid">
-    <div class="card"><div class="icon">📭</div><h3>Wenige Bewerbungen</h3><p>Stellenanzeigen bleiben oft ohne Rückmeldung, denn qualifizierte Fachkräfte sind gefragt und selten aktiv auf Jobsuche.</p></div>
-    <div class="card"><div class="icon">🗂️</div><h3>Unpassende Bewerbungen</h3><p>Wenn Bewerbungen kommen, passen viele nicht: fehlende Qualifikation, unklare Verfügbarkeit oder geringe Wechselbereitschaft.</p></div>
-    <div class="card"><div class="icon">⏱️</div><h3>Aufwändige Vorauswahl</h3><p>Sichten, telefonieren, Termine vereinbaren, absagen: Die Vorauswahl bleibt an Praxisinhaber und Team hängen.</p></div>
-    <div class="card"><div class="icon">👥</div><h3>Belastetes Team</h3><p>Jede unbesetzte Stelle bedeutet Mehrarbeit für das bestehende Team, bis die Lücke geschlossen ist.</p></div>
+<section id="problem" class="alt"><div class="wrap">
+  <h2>Sie kennen das: Die Stelle ist offen, <span>der Alltag läuft weiter</span></h2>
+  <p class="lead">Qualifizierte Fachkräfte sind gefragt und selten aktiv auf Jobsuche. Jede Woche ohne Besetzung trägt Ihr Team mit.</p>
+  <div class="grid three">
+    <div class="card"><div class="icon">📭</div><h3>Kaum Bewerbungen</h3><p>Anzeigen laufen, aber es meldet sich niemand, der wirklich passt.</p></div>
+    <div class="card"><div class="icon">⏱️</div><h3>Vorauswahl kostet Zeit</h3><p>Sichten, anrufen, Termine machen, absagen: Das bleibt an Ihnen hängen.</p></div>
+    <div class="card"><div class="icon">👥</div><h3>Ihr Team ist am Limit</h3><p>Mehrarbeit, Überstunden, Urlaubssperren, bis die Lücke geschlossen ist.</p></div>
   </div>
 </div></section>
 
-<section id="alternativen" class="alt"><div class="wrap">
-  <h2>Die üblichen Wege und ihre <span>Haken</span></h2>
-  <p class="lead">Um offene Stellen zu besetzen, greifen Praxen meist zu einem dieser Wege. Alle haben ihre Berechtigung, lassen aber die Vorauswahl oder das Kostenrisiko bei Ihnen.</p>
-  <div class="alts">
-    <div class="alt-row"><h3>Jobportale &amp; Stellenanzeigen</h3><p>Sie zahlen für Reichweite, unabhängig davon, ob passende Bewerbungen kommen. Die Vorauswahl übernehmen Sie selbst.</p></div>
-    <div class="alt-row"><h3>Social Media &amp; eigene Kampagnen</h3><p>Erfordert Know-how, Zeit und Werbebudget. Ergebnis offen, die Bewerbungen sortieren Sie selbst.</p></div>
-    <div class="alt-row"><h3>Klassische Personalvermittlung</h3><p>Oft hohe Pauschalen oder Provisionen, die sich nach dem Jahresgehalt richten.</p></div>
-    <div class="alt-row"><h3>Empfehlungen &amp; Mundpropaganda</h3><p>Günstig und oft gut, aber nicht planbar, wenn eine Stelle zeitnah besetzt werden muss.</p></div>
+<section id="alternativen"><div class="wrap">
+  <h2>Die üblichen Wege <span>im Vergleich</span></h2>
+  <p class="lead">Jeder Weg hat seine Berechtigung. Der Unterschied liegt darin, wer die Vorauswahl macht und wer das Kostenrisiko trägt.</p>
+  <div class="compare">
+    <div class="cmp"><h3>Stellenanzeigen &amp; Jobportale</h3><dl><dt>Sie zahlen</dt><dd>für die Anzeige, unabhängig vom Ergebnis</dd><dt>Vorauswahl</dt><dd>machen Sie selbst</dd><dt>Risiko</dt><dd>liegt bei Ihnen</dd></dl></div>
+    <div class="cmp"><h3>Klassische Personalvermittlung</h3><dl><dt>Sie zahlen</dt><dd>oft eine Provision, die sich am Jahresgehalt orientiert</dd><dt>Vorauswahl</dt><dd>übernimmt die Agentur</dd><dt>Risiko</dt><dd>hohe Summe auf einmal</dd></dl></div>
+    <div class="cmp ours"><div class="tag">personal@leuffen.de</div><h3>Erfolgsorientierte Vermittlung</h3><dl><dt>Sie zahlen</dt><dd>nur für konkrete Schritte: Gespräch, Einstellung, Probezeit</dd><dt>Vorauswahl</dt><dd>übernehmen wir für Sie</dd><dt>Risiko</dt><dd>auf mehrere Schritte verteilt</dd></dl></div>
   </div>
 </div></section>
 
-<section id="leistungen"><div class="wrap split">
+<section id="leistungen" class="alt"><div class="wrap split">
   <div>
     <h2>Schnell, qualifiziert, <span>passend</span></h2>
-    <p class="lead tight">Wir finden für Ihre Praxis schnell qualifiziertes und passendes Personal. Über eigene Recruiting-Kampagnen gewinnen wir fortlaufend Bewerbungen, prüfen jede Kandidatin vorab und stellen Ihnen nur vor, wer wirklich zu Ihrer Stelle passt.</p>
-    <a class="btn" href="#kontakt-cta">Jetzt unverbindlich anfragen</a>
+    <p class="lead tight">Wir warten nicht auf Bewerbungen, wir gewinnen sie. Über eigene Recruiting-Kampagnen erreichen wir laufend medizinische Fachkräfte, die sich verändern möchten. Ihnen stellen wir nur vor, wer fachlich und organisatorisch zu Ihrer Stelle passt.</p>
+    <a class="btn" href="#kontakt-cta">Offene Stelle melden</a>
   </div>
   <div class="feat">
-    <div><div class="kicker" style="margin-bottom:10px">Was wir für Sie übernehmen</div><h3>Gewinnung passender Bewerbungen</h3><p>Über eigene Recruiting-Kampagnen erreichen wir medizinische Fachkräfte, die sich beruflich verändern möchten.</p></div>
-    <div><h3>Vorqualifizierung</h3><p>Geeignete Kandidatinnen sprechen wir vorab telefonisch oder digital.</p></div>
-    <div><h3>Weiterleitung an Ihre Praxis</h3><p>Sie erhalten ausschließlich vorqualifizierte Bewerberinnen.</p></div>
+    <div class="kicker" style="margin-bottom:0">Das prüfen wir vorab im Gespräch</div>
+    <div><h3>Qualifikation &amp; Erfahrung</h3><p>Ausbildung, Berufserfahrung und Tätigkeitsschwerpunkte</p></div>
+    <div><h3>Verfügbarkeit &amp; Stellenumfang</h3><p>Eintrittstermin, Arbeitszeiten, Voll- oder Teilzeit</p></div>
+    <div><h3>Wechselmotivation</h3><p>Warum die Kandidatin wechseln möchte und was ihr wichtig ist</p></div>
+    <div><h3>Sprache &amp; Passung</h3><p>Kommunikation mit Patienten und Team, Passung zu Ihrer Praxis</p></div>
   </div>
 </div></section>
 
-<section class="alt"><div class="wrap">
-  <h2>Was wir vorab <span>prüfen</span></h2>
-  <p class="lead">Bevor eine Kandidatin Ihrer Praxis vorgestellt wird, klären wir die wichtigsten Punkte im Gespräch.</p>
-  <div class="grid">
-    <div class="card"><div class="icon">🎓</div><h3>Qualifikation &amp; Erfahrung</h3><p>Ausbildung und bisherige Berufserfahrung im medizinischen Bereich.</p></div>
-    <div class="card"><div class="icon">💬</div><h3>Sprachkenntnisse</h3><p>Für den Umgang mit Patientinnen und Patienten sowie im Team.</p></div>
-    <div class="card"><div class="icon">🔄</div><h3>Wechselmotivation</h3><p>Warum die Kandidatin wechseln möchte und was ihr wichtig ist.</p></div>
-    <div class="card"><div class="icon">📅</div><h3>Verfügbarkeit</h3><p>Möglicher Eintrittstermin und gewünschter Stellenumfang.</p></div>
-    <div class="card"><div class="icon">🎯</div><h3>Passung zur Stelle</h3><p>Grundsätzliche Passung zu Ihrer ausgeschriebenen Stelle.</p></div>
-  </div>
-</div></section>
-
-<section><div class="wrap">
-  <h2>Sie sparen <span>Zeit</span> in der Vorauswahl</h2>
-  <p class="lead">Statt unpassende Erstkontakte selbst auszusortieren, sprechen Sie nur mit vorqualifizierten Kandidatinnen. So bleibt mehr Zeit für Ihre Patientinnen und Patienten.</p>
-  <div class="stats">
-    <div class="stat"><b>Vorgeprüft</b><p>nur Kandidatinnen, die grundsätzlich passen</p></div>
-    <div class="stat"><b>Erfolgsorientiert</b><p>Sie zahlen nur für konkrete Vermittlungsschritte</p></div>
-    <div class="stat"><b>Fair</b><p>kein Gespräch, keine Gesprächsgebühr</p></div>
-  </div>
-</div></section>
-
-<section id="verguetung" class="alt"><div class="wrap">
-  <h2>Abrechnung ausschließlich <span>erfolgsorientiert</span></h2>
-  <p class="lead">Sie zahlen nicht für Reichweite oder unqualifizierte Rohbewerbungen, sondern nur für konkrete, vorqualifizierte Vermittlungsschritte.</p>
+<section id="verguetung"><div class="wrap">
+  <h2>Transparente Kosten, <span>nur bei Erfolg</span></h2>
+  <p class="lead">Keine Grundgebühr, keine Kosten für Anzeigen oder unpassende Bewerbungen. Sie zahlen in drei Schritten, jeweils erst dann, wenn ein Ergebnis vorliegt.</p>
   <div class="fees">
-    <div class="fee"><div class="n">1</div><div class="amount">399,00 €</div><h3>pro qualifiziertem Bewerbungsgespräch</h3><p>Fällig, wenn ein qualifiziertes Bewerbungsgespräch zustande gekommen ist.</p></div>
-    <div class="fee"><div class="n">2</div><div class="amount">599,00 €</div><h3>bei erfolgreichem Vertragsabschluss</h3><p>Fällig, wenn Sie die Kandidatin einstellen.</p></div>
-    <div class="fee"><div class="n">3</div><div class="amount">599,00 €</div><h3>nach bestandener Probezeit</h3><p>Fällig, wenn die Kandidatin die Probezeit bestanden hat.</p></div>
+    <div class="fee"><div class="n">1</div><div class="amount">399 €</div><h3>pro qualifiziertem Bewerbungsgespräch</h3><p>Erst wenn eine geprüfte Kandidatin den Gesprächstermin in Ihrer Praxis tatsächlich wahrnimmt.</p></div>
+    <div class="fee"><div class="n">2</div><div class="amount">599 €</div><h3>bei Vertragsabschluss</h3><p>Wenn Sie sich für die Kandidatin entscheiden und einen Arbeitsvertrag schließen.</p></div>
+    <div class="fee"><div class="n">3</div><div class="amount">599 €</div><h3>nach bestandener Probezeit</h3><p>Erst wenn die neue Mitarbeiterin die Probezeit bei Ihnen bestanden hat.</p></div>
   </div>
-  <div class="notes">
-    <div class="card"><h3>Was ist ein qualifiziertes Bewerbungsgespräch?</h3><p>Ein qualifiziertes Bewerbungsgespräch liegt vor, wenn eine von uns vorab geprüfte und grundsätzlich passende Kandidatin mit Ihrer Praxis einen konkreten Gesprächstermin vereinbart und diesen wahrnimmt.</p></div>
-    <div class="card"><h3>Faire Abrechnung</h3><p>Wird ein vereinbarter Gesprächstermin von der Kandidatin nicht wahrgenommen, fällt hierfür keine Gesprächsgebühr an.</p></div>
-    <div class="card"><h3>Voraussetzung für die Vermittlung</h3><p>Die Vorstellung von Kandidatinnen erfolgt ausschließlich mit deren Einverständnis und auf Basis der grundsätzlichen Passung zu Ihrer offenen Stelle.</p></div>
+  <div class="example"><b>Rechenbeispiel:</b> Sie führen zwei Gespräche und stellen eine Kandidatin ein, die die Probezeit besteht. Gesamtkosten: 2 × 399 € + 599 € + 599 € = <b>1.996 €</b>. Erscheint eine Kandidatin nicht zum Termin, zahlen Sie für dieses Gespräch nichts.</div>
+</div></section>
+
+<section id="faq" class="alt"><div class="wrap">
+  <h2>Häufige <span>Fragen</span></h2>
+  <div class="faq">
+    <details><summary>Für welche Stellen können wir Sie beauftragen?</summary><p>Für Stellen mit medizinischem Fachpersonal in Ihrer Praxis, in Voll- oder Teilzeit. Sprechen Sie uns einfach mit Ihrer konkreten Stelle an.</p></details>
+    <details><summary>Was ist ein „qualifiziertes Bewerbungsgespräch“?</summary><p>Ein Gespräch mit einer Kandidatin, die wir vorab geprüft haben, die grundsätzlich zu Ihrer Stelle passt und die den vereinbarten Termin in Ihrer Praxis wahrnimmt.</p></details>
+    <details><summary>Was passiert, wenn eine Kandidatin nicht erscheint?</summary><p>Dann fällt für diesen Termin keine Gebühr an.</p></details>
+    <details><summary>Entstehen Kosten, wenn niemand passt?</summary><p>Nein. Sie zahlen nur für tatsächlich stattgefundene qualifizierte Gespräche, für eine Einstellung und für eine bestandene Probezeit.</p></details>
+    <details><summary>Wer entscheidet, wen wir einstellen?</summary><p>Immer Sie. Wir schlagen vor, Sie führen die Gespräche und treffen die Entscheidung.</p></details>
+    <details><summary>Wie gehen Sie mit den Daten der Bewerberinnen um?</summary><p>Wir stellen Kandidatinnen ausschließlich mit deren Einverständnis vor. Details finden Sie in unseren <a href="https://med.leuffen.de/datenschutz/" target="_blank" rel="noopener">Datenschutzhinweisen</a>.</p></details>
   </div>
 </div></section>
 
 <section id="kontakt-cta"><div class="wrap">
   <div class="cta">
-    <h2>Offene Stelle in Ihrer Praxis?</h2>
-    <p>Melden Sie uns Ihre Stelle. Wir besprechen Ihre Anforderungen und starten mit der Suche nach passenden Kandidatinnen.</p>
+    <h2>Welche Stelle dürfen wir für Sie besetzen?</h2>
+    <p>Rufen Sie uns an oder schreiben Sie uns. In einem kurzen Gespräch klären wir Ihre Anforderungen, danach beginnen wir mit der Suche.</p>
     <div class="actions">
-      <a class="btn" href="mailto:personal@leuffen.de?subject=Anfrage%20medizinisches%20Fachpersonal">personal@leuffen.de</a>
+      <a class="btn" href="mailto:personal@leuffen.de?subject=Offene%20Stelle%20in%20unserer%20Praxis">personal@leuffen.de</a>
       <a class="btn ghost" href="tel:+4920185891930">(0201) 85 89 19 30</a>
     </div>
   </div>
@@ -274,12 +282,12 @@ h1,h2,h3{overflow-wrap:break-word}
 
 <section id="kontakt" class="alt"><div class="wrap">
   <div class="kicker">Kontakt</div>
-  <h2>Wir sind für Sie da</h2>
+  <h2>Persönlich für Sie erreichbar</h2>
   <div class="contact">
-    <div class="card"><b>Adresse</b>leuffen.de<br>Mathildenstr. 9-11<br>45130 Essen</div>
     <div class="card"><b>Telefon</b><a href="tel:+4920185891930">(0201) 85 89 19 30</a></div>
     <div class="card"><b>E-Mail</b><a href="mailto:personal@leuffen.de">personal@leuffen.de</a></div>
     <div class="card"><b>Erreichbarkeit</b>Mo.–Sa. 09:00 bis 18:00 Uhr</div>
+    <div class="card"><b>Adresse</b>leuffen.de<br>Mathildenstr. 9-11<br>45130 Essen</div>
   </div>
 </div></section>
 </main>
@@ -287,7 +295,7 @@ h1,h2,h3{overflow-wrap:break-word}
 <footer><div class="wrap">
   <div class="cols">
     <div><img class="logo" src="data:image/png;base64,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" alt="leuffen.de" width="109" height="34"><p>Erfolgsorientierte Vermittlung von vorqualifiziertem medizinischem Fachpersonal.</p></div>
-    <div><h5>Personalvermittlung</h5><ul><li><a href="#leistungen">Leistungen</a></li><li><a href="#verguetung">Vergütung</a></li><li><a href="#kontakt">Kontakt</a></li></ul></div>
+    <div><h5>Personalvermittlung</h5><ul><li><a href="#ablauf">So funktioniert’s</a></li><li><a href="#verguetung">Kosten</a></li><li><a href="#faq">Häufige Fragen</a></li><li><a href="#kontakt">Kontakt</a></li></ul></div>
     <div><h5>leuffen</h5><ul><li><a href="https://med.leuffen.de/">Praxis-Websites (med)</a></li><li><a href="https://leuffen.de/">leuffen.de</a></li></ul></div>
     <div><h5>Rechtliches</h5><ul><li><a href="https://med.leuffen.de/impressum/" target="_blank" rel="noopener">Impressum</a></li><li><a href="https://med.leuffen.de/datenschutz/" target="_blank" rel="noopener">Datenschutzhinweise</a></li><li><a href="https://med.leuffen.de/agb/" target="_blank" rel="noopener">AGB</a></li></ul></div>
   </div>
