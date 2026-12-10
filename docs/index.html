@@ -193,7 +193,7 @@ h1,h2,.fee .amount,.kpis b{font-family:"LInterDisplay","LInter",system-ui,sans-s
 h1{letter-spacing:-.025em;text-wrap:balance}h2{text-wrap:balance}h2{letter-spacing:-.02em}
 b,strong,h3,h5,.btn,nav a,summary,.eyebrow,.kicker,.tag{font-weight:600}
 .hero{padding:88px 0 96px}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:56px;align-items:center}
+.hero-grid{display:block}.hero-grid>div{max-width:900px!important}
 .hero .wrap.hero-grid>div{max-width:none}
 .hero-visual{position:relative}
 .pcard{background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:0 30px 60px -20px rgba(25,25,25,.18);padding:26px}
@@ -258,31 +258,18 @@ section.dark .fine{color:#cfe8cf}
     <h1>Wir finden <span>schnell qualifiziertes und passendes</span> Personal für Ihre Praxis</h1>
     <p class="sub">Sie zahlen nur, wenn es klappt.</p>
     <ul class="checks">
-      <li>Vorab geprüfte Kandidatinnen</li>
+      <li>Vorab geprüfte Fachkräfte</li>
       <li>Keine Grundgebühr</li>
       <li>Ihr Aufwand: ein Telefonat</li>
     </ul>
     <div class="actions"><a class="btn" href="#kontakt-cta">Offene Stelle melden</a><a class="btn ghost" href="#verguetung">Kosten ansehen</a></div>
   </div>
-  <div class="hero-visual" aria-hidden="true">
-    <div class="pcard">
-      <div class="pc-head"><div class="avatar"></div><div><div class="pc-label">Beispiel</div><div class="pc-title">Kandidatin, vorab geprüft</div></div></div>
-      <ul class="pc-list">
-        <li>Qualifikation &amp; Erfahrung<span>✓</span></li>
-        <li>Verfügbarkeit &amp; Stellenumfang<span>✓</span></li>
-        <li>Wechselmotivation<span>✓</span></li>
-        <li>Passung zu Ihrer Stelle<span>✓</span></li>
-      </ul>
-      <div class="pc-foot"><span>Vorgespräch geführt</span><b>Passt</b></div>
-    </div>
-    <div class="pbadge">Nur bei Erfolg</div>
-  </div>
 </div></div>
 
 <div class="trustbar"><div class="wrap">
   <div><b>Nur bei Erfolg</b><span>Keine Grundgebühr, kein Vorab-Honorar</span></div>
-  <div><b>Persönlich geprüft</b><span>Vorgespräch mit jeder Kandidatin</span></div>
-  <div><b>Mit Einverständnis</b><span>Jede Vorstellung nur mit Zustimmung der Kandidatin</span></div>
+  <div><b>Persönlich geprüft</b><span>Vorgespräch mit allen Bewerbenden</span></div>
+  <div><b>Mit Einverständnis</b><span>Vorstellung nur mit Zustimmung der Bewerbenden</span></div>
   <div><b>Ein Angebot von leuffen.de</b><span>Ihr Partner für Praxen aus Essen</span></div>
 </div></div>
 
@@ -290,7 +277,7 @@ section.dark .fine{color:#cfe8cf}
   <h2>So einfach <span>geht’s</span></h2>
   <div class="steps">
     <div class="step"><div class="n">1</div><h3>Stelle melden</h3><p>Ein kurzes Telefonat. Mehr brauchen wir nicht.</p></div>
-    <div class="step"><div class="n">2</div><h3>Wir suchen und prüfen</h3><p>Eigene Kampagnen, persönliches Vorgespräch mit jeder Kandidatin.</p></div>
+    <div class="step"><div class="n">2</div><h3>Wir suchen und prüfen</h3><p>Eigene Kampagnen, persönliches Vorgespräch mit allen Bewerbenden.</p></div>
     <div class="step"><div class="n">3</div><h3>Sie lernen nur Passende kennen</h3><p>Sie führen nur Gespräche, die sich lohnen.</p></div>
   </div>
 </div></section>
@@ -308,9 +295,9 @@ section.dark .fine{color:#cfe8cf}
 <section id="verguetung" class="dark"><div class="wrap">
   <h2>Klare Preise. <span>Nur bei Erfolg.</span></h2>
   <div class="fees">
-    <div class="fee"><div class="amount">399 €</div><h3>pro Bewerbungsgespräch</h3><p>Nur wenn die Kandidatin wirklich erscheint.</p></div>
+    <div class="fee"><div class="amount">399 €</div><h3>pro Bewerbungsgespräch</h3><p>Nur wenn das Gespräch wirklich stattfindet.</p></div>
     <div class="fee"><div class="amount">599 €</div><h3>bei Einstellung</h3><p>Wenn Sie den Vertrag schließen.</p></div>
-    <div class="fee"><div class="amount">599 €</div><h3>nach der Probezeit</h3><p>Wenn sie bleibt.</p></div>
+    <div class="fee"><div class="amount">599 €</div><h3>nach der Probezeit</h3><p>Wenn die neue Fachkraft bleibt.</p></div>
   </div>
   <p class="fine">Keine Grundgebühr. Kein Vorab-Honorar. Kein Gespräch, keine Kosten.</p>
 </div></section>
@@ -318,9 +305,9 @@ section.dark .fine{color:#cfe8cf}
 <section id="faq"><div class="wrap">
   <h2>Kurz <span>gefragt</span></h2>
   <div class="faq">
-    <details><summary>Was ist ein qualifiziertes Gespräch?</summary><p>Eine von uns geprüfte, passende Kandidatin nimmt den Termin in Ihrer Praxis wahr.</p></details>
+    <details><summary>Was ist ein qualifiziertes Gespräch?</summary><p>Eine von uns geprüfte, passende Fachkraft nimmt den Termin in Ihrer Praxis wahr.</p></details>
     <details><summary>Und wenn niemand passt?</summary><p>Dann zahlen Sie nichts.</p></details>
-    <details><summary>Wer entscheidet?</summary><p>Immer Sie. Kandidatinnen stellen wir nur mit deren Einverständnis vor.</p></details>
+    <details><summary>Wer entscheidet?</summary><p>Immer Sie. Bewerbende stellen wir nur mit deren Einverständnis vor.</p></details>
   </div>
 </div></section>
 
